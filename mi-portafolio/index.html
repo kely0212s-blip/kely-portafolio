@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio personal de Maikelys (Kely) — Estudiante de Informática, desarrolladora web junior e ilustradora/animadora digital 2D." />
+  <meta name="theme-color" content="#070708" />
+  <title>Maikelys (Kely) | Desarrollo Web &amp; Arte Digital 2D</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-top" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-bottom" aria-hidden="true"></div>
+
+  <!-- Navegación principal -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Inicio - Maikelys (Kely)">
+        <span class="brand-mark">K</span>
+        <span class="brand-text">KELY<span class="accent">.DEV</span></span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Abrir menú de navegación"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#milo-j" class="nav-link">Milo J PWA</a>
+        <a href="#todo-impresion" class="nav-link">Sistema POS</a>
+        <a href="#arte-2d" class="nav-link">Arte &amp; 2D</a>
+        <a href="#sobre-mi" class="nav-link">Sobre mí</a>
+        <a href="#contacto" class="nav-link nav-cta">Contactar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Inicio -->
+    <section class="hero section" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Disponible para proyectos &amp; colaboraciones</span>
+          </div>
+
+          <p class="hero-eyebrow">Estudiante de Informática · Perfil Híbrido</p>
+          <h1 class="hero-title">
+            Hola, soy <span class="highlight">Maikelys</span>
+            <span class="hero-nickname">(Kely)</span>
+          </h1>
+          <p class="hero-subtitle">
+            Desarrolladora Web Junior <span class="sep">&times;</span> Ilustradora y Animadora Digital 2D
+          </p>
+          <p class="hero-summary">
+            Combino la lógica del código con la expresividad de la ilustración y animación cuadro a cuadro.
+            Diseño aplicaciones web modernas, sistemas funcionales con bases de datos y piezas visuales con identidad propia.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#milo-j" class="btn btn-primary">
+              <span>Ver proyectos</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#contacto" class="btn btn-outline">Contactar</a>
+          </div>
+
+          <div class="hero-stack" aria-label="Tecnologías y herramientas principales">
+            <span class="stack-chip">HTML5</span>
+            <span class="stack-chip">CSS3</span>
+            <span class="stack-chip">JavaScript</span>
+            <span class="stack-chip">PHP</span>
+            <span class="stack-chip">MySQL</span>
+            <span class="stack-chip">C++</span>
+            <span class="stack-chip stack-chip-art">Ibis Paint X</span>
+            <span class="stack-chip stack-chip-art">Alight Motion</span>
+            <span class="stack-chip stack-chip-art">Synfig Studio</span>
+          </div>
+        </div>
+
+        <aside class="hero-visual reveal" aria-label="Resumen visual de perfil">
+          <div class="profile-card">
+            <div class="profile-card-top">
+              <span class="mono-tag">PORTFOLIO // 2026</span>
+              <span class="dual-badge">CODE + 2D ART</span>
+            </div>
+
+            <div class="profile-preview-grid">
+              <button
+                type="button"
+                class="preview-tile lightbox-trigger"
+                data-type="image"
+                data-src="img/PORTADA PC.png"
+                data-title="Milo J PWA — Vista principal en escritorio"
+                data-category="Desarrollo Web"
+                data-group="hero"
+                aria-label="Ampliar vista previa de Milo J PWA"
+              >
+                <img src="img/PORTADA PC.png" alt="Vista previa de la aplicación web Milo J en escritorio" />
+                <span class="tile-label">Web App PWA</span>
+              </button>
+
+              <button
+                type="button"
+                class="preview-tile lightbox-trigger"
+                data-type="image"
+                data-src="img/dibujo 1.jpeg"
+                data-title="Ilustración Digital 2D — Maikelys"
+                data-category="Ilustración 2D"
+                data-group="hero"
+                aria-label="Ampliar ilustración digital 2D"
+              >
+                <img src="img/dibujo 1.jpeg" alt="Ilustración digital 2D realizada por Maikelys" />
+                <span class="tile-label">Ilustración 2D</span>
+              </button>
+            </div>
+
+            <div class="profile-metrics">
+              <div class="metric">
+                <strong>2</strong>
+                <span>Proyectos Web</span>
+              </div>
+              <div class="metric">
+                <strong>6</strong>
+                <span>Obras &amp; Loops 2D</span>
+              </div>
+              <div class="metric">
+                <strong>9</strong>
+                <span>Herramientas</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Proyecto Destacado: Milo J PWA -->
+    <section class="section" id="milo-j">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">01 / PROYECTO DESTACADO</span>
+            <h2 class="section-title">Web App Interactiva <span class="highlight">Milo J</span></h2>
+          </div>
+          <p class="section-lead">
+            Aplicación web progresiva (PWA) desplegada en Vercel que integra reproductor de música,
+            trivia cronometrada y minijuego rítmico con experiencia fluida en PC y móvil.
+          </p>
+        </div>
+
+        <div class="featured-project reveal">
+          <!-- Carrusel interactivo -->
+          <div class="carousel-shell" id="milo-carousel" aria-label="Galería interactiva de la PWA Milo J">
+            <div class="carousel-stage">
+              <div class="carousel-meta">
+                <span class="carousel-badge" id="milo-badge">Escritorio</span>
+                <span class="carousel-counter" id="milo-counter">1 / 6</span>
+              </div>
+
+              <button
+                type="button"
+                class="carousel-main-btn"
+                id="milo-open-lightbox"
+                aria-label="Ampliar imagen actual del proyecto Milo J"
+              >
+                <img
+                  id="milo-main-img"
+                  src="img/PORTADA PC.png"
+                  alt="Vista principal en escritorio de la Web App Milo J"
+                />
+                <span class="zoom-hint">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M21 21l-4.35-4.35M11 8v6M8 11h6" stroke-linecap="round" />
+                  </svg>
+                  Ampliar vista
+                </span>
+              </button>
+
+              <div class="carousel-controls">
+                <button type="button" class="carousel-arrow" id="milo-prev" aria-label="Imagen anterior">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+                <p class="carousel-caption" id="milo-caption">Vista principal en escritorio</p>
+                <button type="button" class="carousel-arrow" id="milo-next" aria-label="Siguiente imagen">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="carousel-thumbs" role="tablist" aria-label="Seleccionar captura de Milo J">
+              <button
+                type="button"
+                class="thumb-btn is-active"
+                data-index="0"
+                data-src="img/PORTADA PC.png"
+                data-caption="Vista principal en escritorio"
+                data-badge="Escritorio"
+                aria-label="Ver captura: Vista principal en escritorio"
+              >
+                <img src="img/PORTADA PC.png" alt="Miniatura Portada PC" />
+              </button>
+              <button
+                type="button"
+                class="thumb-btn"
+                data-index="1"
+                data-src="img/JUEGOS PC.png"
+                data-caption="Minijuego rítmico y trivia con temporizador"
+                data-badge="Escritorio · Juego"
+                aria-label="Ver captura: Minijuego rítmico y trivia"
+              >
+                <img src="img/JUEGOS PC.png" alt="Miniatura Juegos PC" />
+              </button>
+              <button
+                type="button"
+                class="thumb-btn"
+                data-index="2"
+                data-src="img/LISTA PC.png"
+                data-caption="Reproductor y lista de canciones en PC"
+                data-badge="Escritorio · Audio"
+                aria-label="Ver captura: Reproductor y lista en PC"
+              >
+                <img src="img/LISTA PC.png" alt="Miniatura Lista PC" />
+              </button>
+              <button
+                type="button"
+                class="thumb-btn"
+                data-index="3"
+                data-src="img/portada.jpeg"
+                data-caption="Vista móvil adaptada a pantalla táctil"
+                data-badge="Móvil"
+                aria-label="Ver captura: Vista móvil"
+              >
+                <img src="img/portada.jpeg" alt="Miniatura Portada Móvil" />
+              </button>
+              <button
+                type="button"
+                class="thumb-btn"
+                data-index="4"
+                data-src="img/lista.jpeg"
+                data-caption="Lista de canciones optimizada para móvil"
+                data-badge="Móvil · Audio"
+                aria-label="Ver captura: Lista en móvil"
+              >
+                <img src="img/lista.jpeg" alt="Miniatura Lista Móvil" />
+              </button>
+              <button
+                type="button"
+                class="thumb-btn"
+                data-index="5"
+                data-src="img/APP.jpeg"
+                data-caption="Ícono de la app instalada en el teléfono"
+                data-badge="PWA Instalada"
+                aria-label="Ver captura: Ícono de app instalada"
+              >
+                <img src="img/APP.jpeg" alt="Miniatura Ícono App instalada" />
+              </button>
+            </div>
+          </div>
+
+          <!-- Detalles + Bloque ¿Cómo instalarla? -->
+          <div class="featured-details">
+            <div class="detail-card">
+              <span class="mono-tag">PWA // VERCEL READY</span>
+              <h3>Experiencia musical e interactiva sin tiendas de apps</h3>
+              <p>
+                Aplicación web progresiva (PWA) desplegada en Vercel con reproductor de música integrado,
+                trivia con temporizador para poner a prueba conocimientos musicales y un minijuego rítmico interactivo.
+              </p>
+
+              <ul class="feature-list">
+                <li>Reproductor personalizado con lista de pistas y controles en PC y móvil.</li>
+                <li>Modo trivia cronometrado con puntuación dinámica.</li>
+                <li>Minijuego rítmico responsivo adaptado a teclado y pantalla táctil.</li>
+                <li>Instalable como aplicación nativa mediante Manifest y Service Worker.</li>
+              </ul>
+
+              <div class="project-actions">
+                <a
+                  href="https://sitio-web-milo-j.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  <span>Abrir web en vivo</span>
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+                <span class="url-hint">Desplegada en Vercel: <code>sitio-web-milo-j.vercel.app</code></span>
+              </div>
+            </div>
+
+            <!-- Bloque visual: ¿Cómo instalarla? -->
+            <div class="install-box">
+              <div class="install-header">
+                <span class="install-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <div>
+                  <h3>¿Cómo instalarla?</h3>
+                  <p>
+                    No requiere <strong>Play Store</strong> ni <strong>App Store</strong>: se instala directamente desde el
+                    navegador (Safari o Chrome) en iPhone, Android o PC siguiendo estos pasos:
+                  </p>
+                </div>
+              </div>
+
+              <div class="install-steps">
+                <article class="install-step">
+                  <span class="step-device">iPhone · Safari</span>
+                  <p>Toca <strong>&bull;&bull;&bull;</strong> &rarr; <strong>Compartir</strong>, baja hasta <strong>&ldquo;Agregar a Inicio&rdquo;</strong>, mantén activo <strong>&ldquo;Abrir como app web&rdquo;</strong> y pulsa <strong>Agregar</strong>.</p>
+                </article>
+                <article class="install-step">
+                  <span class="step-device">Android · Chrome</span>
+                  <p>Toca el menú <strong>&#8942;</strong> arriba a la derecha, selecciona <strong>&ldquo;Instalar y crear acceso directo&rdquo;</strong>, elige <strong>Instalar</strong> y espera unos segundos.</p>
+                </article>
+                <article class="install-step">
+                  <span class="step-device">PC · Google Chrome</span>
+                  <p>Abre el menú <strong>&#8942;</strong> &rarr; <strong>&ldquo;Transmitir, guardar y compartir&rdquo;</strong> &rarr; <strong>&ldquo;Instalar Milo J — Canciones y Juegos...&rdquo;</strong> y confirma en <strong>Siguiente / Instalar</strong>.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyecto Académico: Todo Impresión C.A. -->
+    <section class="section section-alt" id="todo-impresion">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">02 / PROYECTO ACADÉMICO</span>
+            <h2 class="section-title">Sistema Punto de Venta Web <span class="highlight">Todo Impresión C.A.</span></h2>
+          </div>
+          <p class="section-lead">
+            Ficha técnica de sistema empresarial desarrollado con PHP y MySQL, enfocado en la gestión ágil de ventas,
+            reportes e integridad de datos relacionales.
+          </p>
+        </div>
+
+        <div class="pos-layout reveal">
+          <aside class="spec-sheet">
+            <div class="spec-header">
+              <span class="mono-tag">FICHA TÉCNICA // POS WEB</span>
+              <h3>Arquitectura &amp; Rol</h3>
+            </div>
+            <p class="spec-description">
+              Sistema web desarrollado con <strong>PHP</strong> y <strong>MySQL</strong> donde diseñé y programé los
+              módulos de <strong>ventas</strong> y <strong>generación de reportes</strong>, cuidando la estructura de la
+              base de datos relacional y la facilidad de uso para el operador diario.
+            </p>
+
+            <dl class="spec-table">
+              <div class="spec-row">
+                <dt>Tipo de proyecto</dt>
+                <dd>Sistema Punto de Venta (POS) Web</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Backend &amp; BD</dt>
+                <dd>PHP + MySQL (Modelo Relacional)</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Módulos clave</dt>
+                <dd>Autenticación, Ventas, Barra lateral y Reportes</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Enfoque UI/UX</dt>
+                <dd>Navegación clara, flujo rápido y legible</dd>
+              </div>
+            </dl>
+
+            <div class="spec-tags">
+              <span class="stack-chip">PHP</span>
+              <span class="stack-chip">MySQL</span>
+              <span class="stack-chip">SQL Relacional</span>
+              <span class="stack-chip">Reportes</span>
+              <span class="stack-chip">UX Operativa</span>
+            </div>
+          </aside>
+
+          <div class="pos-gallery" aria-label="Galería del sistema Todo Impresión C.A.">
+            <article class="pos-card pos-card-wide">
+              <button
+                type="button"
+                class="media-trigger lightbox-trigger"
+                data-type="image"
+                data-src="img/portada programa de ventas.png"
+                data-title="Todo Impresión C.A. — Inicio / Login del sistema"
+                data-category="Sistema POS · PHP & MySQL"
+                data-group="pos"
+                aria-label="Ampliar imagen: Inicio y Login del sistema"
+              >
+                <img src="img/portada programa de ventas.png" alt="Pantalla de inicio y login del sistema Todo Impresión C.A." />
+                <span class="media-overlay"><span>Ver en grande</span></span>
+              </button>
+              <div class="pos-card-body">
+                <span class="mono-tag">01 · ACCESO</span>
+                <h4>Inicio / Login del sistema</h4>
+                <p>Interfaz de autenticación de usuarios para controlar el acceso a las operaciones comerciales.</p>
+              </div>
+            </article>
+
+            <article class="pos-card">
+              <button
+                type="button"
+                class="media-trigger lightbox-trigger"
+                data-type="image"
+                data-src="img/entrada.png"
+                data-title="Todo Impresión C.A. — Panel principal"
+                data-category="Sistema POS · PHP & MySQL"
+                data-group="pos"
+                aria-label="Ampliar imagen: Panel principal del sistema"
+              >
+                <img src="img/entrada.png" alt="Panel principal del sistema punto de venta Todo Impresión C.A." />
+                <span class="media-overlay"><span>Ver en grande</span></span>
+              </button>
+              <div class="pos-card-body">
+                <span class="mono-tag">02 · DASHBOARD</span>
+                <h4>Panel principal</h4>
+                <p>Vista de bienvenida e indicadores operativos para iniciar rápidamente el registro de ventas.</p>
+              </div>
+            </article>
+
+            <article class="pos-card">
+              <button
+                type="button"
+                class="media-trigger lightbox-trigger"
+                data-type="image"
+                data-src="img/barra lateral.png"
+                data-title="Todo Impresión C.A. — Menú y módulos del sistema"
+                data-category="Sistema POS · PHP & MySQL"
+                data-group="pos"
+                aria-label="Ampliar imagen: Menú y módulos del sistema"
+              >
+                <img src="img/barra lateral.png" alt="Barra lateral con menú y módulos del sistema Todo Impresión C.A." />
+                <span class="media-overlay"><span>Ver en grande</span></span>
+              </button>
+              <div class="pos-card-body">
+                <span class="mono-tag">03 · MÓDULOS</span>
+                <h4>Menú y módulos del sistema</h4>
+                <p>Barra lateral organizada para alternar entre ventas, inventario, clientes y generación de reportes.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería de Arte Digital y Animación 2D -->
+    <section class="section" id="arte-2d">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <span class="section-kicker">03 / GALERÍA CREATIVA</span>
+            <h2 class="section-title">Arte Digital &amp; <span class="highlight">Animación 2D</span></h2>
+            <p class="section-lead">
+              Obras ilustradas y piezas animadas en Ibis Paint X, Alight Motion y Synfig Studio.
+              Haz clic en cualquier pieza para verla en detalle (con opción de audio en los videos).
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filtrar galería de arte y animación">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+              Todos <span class="filter-count">6</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="ilustracion" role="tab" aria-selected="false">
+              Ilustraciones 2D <span class="filter-count">3</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="animacion" role="tab" aria-selected="false">
+              Animaciones <span class="filter-count">3</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="art-grid reveal" id="art-grid">
+          <!-- Ilustraciones 2D -->
+          <article class="art-card" data-category="ilustracion">
+            <button
+              type="button"
+              class="art-trigger lightbox-trigger"
+              data-type="image"
+              data-src="img/dibujo 1.jpeg"
+              data-title="Ilustración 2D #1"
+              data-category="Ilustraciones 2D"
+              data-group="art"
+              aria-label="Abrir Ilustración 2D #1 en modal"
+            >
+              <img src="img/dibujo 1.jpeg" alt="Ilustración digital 2D número 1 por Maikelys" loading="lazy" />
+              <span class="art-badge">Ilustración 2D</span>
+              <span class="art-hover">Ampliar obra</span>
+            </button>
+            <div class="art-meta">
+              <h3>Ilustración Digital I</h3>
+              <span>Ibis Paint X</span>
+            </div>
+          </article>
+
+          <article class="art-card" data-category="ilustracion">
+            <button
+              type="button"
+              class="art-trigger lightbox-trigger"
+              data-type="image"
+              data-src="img/dibujo 2.jpeg"
+              data-title="Ilustración 2D #2"
+              data-category="Ilustraciones 2D"
+              data-group="art"
+              aria-label="Abrir Ilustración 2D #2 en modal"
+            >
+              <img src="img/dibujo 2.jpeg" alt="Ilustración digital 2D número 2 por Maikelys" loading="lazy" />
+              <span class="art-badge">Ilustración 2D</span>
+              <span class="art-hover">Ampliar obra</span>
+            </button>
+            <div class="art-meta">
+              <h3>Ilustración Digital II</h3>
+              <span>Ibis Paint X</span>
+            </div>
+          </article>
+
+          <article class="art-card" data-category="ilustracion">
+            <button
+              type="button"
+              class="art-trigger lightbox-trigger"
+              data-type="image"
+              data-src="img/dibujo 3.jpeg"
+              data-title="Ilustración 2D #3"
+              data-category="Ilustraciones 2D"
+              data-group="art"
+              aria-label="Abrir Ilustración 2D #3 en modal"
+            >
+              <img src="img/dibujo 3.jpeg" alt="Ilustración digital 2D número 3 por Maikelys" loading="lazy" />
+              <span class="art-badge">Ilustración 2D</span>
+              <span class="art-hover">Ampliar obra</span>
+            </button>
+            <div class="art-meta">
+              <h3>Ilustración Digital III</h3>
+              <span>Ibis Paint X</span>
+            </div>
+          </article>
+
+          <!-- Animaciones 2D -->
+          <article class="art-card" data-category="animacion">
+            <button
+              type="button"
+              class="art-trigger lightbox-trigger"
+              data-type="video"
+              data-src="img/denji.mp4"
+              data-title="Animación 2D — Denji"
+              data-category="Animaciones 2D"
+              data-group="art"
+              aria-label="Abrir animación Denji en modal con opción de sonido"
+            >
+              <video autoplay loop muted playsinline preload="metadata">
+                <source src="img/denji.mp4" type="video/mp4" />
+              </video>
+              <span class="art-badge art-badge-video">Animación · Video</span>
+              <span class="art-hover">Ver y activar sonido</span>
+            </button>
+            <div class="art-meta">
+              <h3>Denji (Loop Animado)</h3>
+              <span>Animación 2D · Clic para audio</span>
+            </div>
+          </article>
+
+          <article class="art-card" data-category="animacion">
+            <button
+              type="button"
+              class="art-trigger lightbox-trigger"
+              data-type="video"
+              data-src="img/draw.mp4"
+              data-title="Animación 2D — Draw"
+              data-category="Animaciones 2D"
+              data-group="art"
+              aria-label="Abrir animación Draw en modal con opción de sonido"
+            >
+              <video autoplay loop muted playsinline preload="metadata">
+                <source src="img/draw.mp4" type="video/mp4" />
+              </video>
+              <span class="art-badge art-badge-video">Animación · Video</span>
+              <span class="art-hover">Ver y activar sonido</span>
+            </button>
+            <div class="art-meta">
+              <h3>Draw (Proceso / Animación)</h3>
+              <span>Arte 2D · Clic para audio</span>
+            </div>
+          </article>
+
+          <article class="art-card" data-category="animacion">
+            <button
+              type="button"
+              class="art-trigger lightbox-trigger"
+              data-type="video"
+              data-src="img/sueños.mp4"
+              data-title="Animación 2D — Sueños"
+              data-category="Animaciones 2D"
+              data-group="art"
+              aria-label="Abrir animación Sueños en modal con opción de sonido"
+            >
+              <video autoplay loop muted playsinline preload="metadata">
+                <source src="img/sueños.mp4" type="video/mp4" />
+              </video>
+              <span class="art-badge art-badge-video">Animación · Video</span>
+              <span class="art-hover">Ver y activar sonido</span>
+            </button>
+            <div class="art-meta">
+              <h3>Sueños (Animación 2D)</h3>
+              <span>Motion 2D · Clic para audio</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre mí y Habilidades -->
+    <section class="section section-alt" id="sobre-mi">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">04 / PERFIL &amp; STACK</span>
+            <h2 class="section-title">Sobre mí y <span class="highlight">Habilidades</span></h2>
+          </div>
+          <p class="section-lead">
+            Soy <strong>Maikelys (Kely)</strong>, estudiante de Informática apasionada por construir interfaces claras,
+            bases de datos sólidas y universos visuales en 2D.
+          </p>
+        </div>
+
+        <div class="skills-grid reveal">
+          <article class="skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">&lt;/&gt;</span>
+              <div>
+                <span class="mono-tag">LÓGICA &amp; CÓDIGO</span>
+                <h3>Habilidades Técnicas</h3>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Desarrollo interfaces web responsivas, lógica de negocio en servidor, consultas relacionales y fundamentos de programación estructurada.
+            </p>
+            <div class="skill-groups">
+              <div class="skill-item">
+                <h4>Desarrollo Web Frontend</h4>
+                <p>HTML5 semántico, CSS3 moderno (Grid/Flexbox, diseño responsivo) y JavaScript vanilla limpio.</p>
+              </div>
+              <div class="skill-item">
+                <h4>Backend y Bases de Datos</h4>
+                <p>PHP y MySQL para sistemas de gestión, módulos de ventas, reportes y modelado relacional.</p>
+              </div>
+              <div class="skill-item">
+                <h4>Programación</h4>
+                <p>C++ aplicado a lógica algorítmica, estructuras de datos y resolución de problemas.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">&#9998;</span>
+              <div>
+                <span class="mono-tag">ARTE &amp; MOVIMIENTO</span>
+                <h3>Habilidades Creativas</h3>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Creación de personajes, composición digital, color y animación 2D orientada a transmitir ritmo y narrativa visual.
+            </p>
+            <div class="skill-groups">
+              <div class="skill-item">
+                <h4>Ilustración Digital 2D</h4>
+                <p>Bocetado, lineart, sombreado y acabados expresivos en <strong>Ibis Paint X</strong>.</p>
+              </div>
+              <div class="skill-item">
+                <h4>Motion Graphics &amp; Edición</h4>
+                <p>Composición dinámica, transiciones, cámara y sincronización en <strong>Alight Motion</strong>.</p>
+              </div>
+              <div class="skill-item">
+                <h4>Animación Vectorial 2D</h4>
+                <p>Interpolación, keyframes y secuencias animadas en <strong>Synfig Studio</strong>.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="contact-banner reveal">
+          <div class="contact-copy">
+            <span class="section-kicker">05 / CONTACTO</span>
+            <h2 class="section-title">¿Trabajamos <span class="highlight">juntos</span>?</h2>
+            <p>
+              Estoy abierta a oportunidades como desarrolladora web junior, colaboraciones en proyectos académicos o freelance,
+              y encargos de ilustración o animación 2D.
+            </p>
+          </div>
+
+          <div class="contact-links">
+            <a href="https://www.freelancer.es/u/maikelyss?sb=t" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <span class="contact-label">Freelancer</span>
+              <strong>maikelyss</strong>
+              <span class="contact-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <a href="https://www.instagram.com/bunnyyy2d?bqrl=dmI3eHc0ZnYzYTc5&utm_source=qr" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <span class="contact-label">Instagram artístico</span>
+              <strong>@bunnyyy2d</strong>
+              <span class="contact-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <a href="https://github.com/kely0212s-blip" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <span class="contact-label">Código y repositorios</span>
+              <strong>kely0212s-blip</strong>
+              <span class="contact-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <a href="mailto:kely0212s@gmail.com" class="contact-card contact-card-accent">
+              <span class="contact-label">Correo electrónico</span>
+              <strong>kely0212s@gmail.com</strong>
+              <span class="contact-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Maikelys (Kely). Diseñado en negro y amarillo &middot; Listo para Vercel.</p>
+      <a href="#top" class="back-top">Volver arriba &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Modal / Lightbox global para imágenes y videos -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog">
+      <header class="lightbox-header">
+        <div class="lightbox-info">
+          <span class="mono-tag" id="lightbox-category">Vista</span>
+          <h3 id="lightbox-title">Detalle</h3>
+        </div>
+        <div class="lightbox-actions">
+          <button
+            type="button"
+            class="lightbox-sound-btn"
+            id="lightbox-sound-toggle"
+            hidden
+          >
+            Activar sonido
+          </button>
+          <button
+            type="button"
+            class="lightbox-close"
+            id="lightbox-close"
+            aria-label="Cerrar modal"
+          >
+            &times;
+          </button>
+        </div>
+      </header>
+
+      <div class="lightbox-body">
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Elemento anterior">
+          &#8249;
+        </button>
+
+        <div class="lightbox-stage">
+          <img id="lightbox-img" src="" alt="" hidden />
+          <video id="lightbox-video" controls loop playsinline hidden></video>
+        </div>
+
+        <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Siguiente elemento">
+          &#8250;
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
